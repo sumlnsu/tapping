@@ -321,6 +321,31 @@
 }
 @media (max-width: 379px) { :root { --bt-time-w: 2.9rem; } }
 
+/* ---------- 문자(Moonjar) 서체 견본 페이지 (projects/moonjar/site, 2026-12-30) : 이 페이지에서만 쓰는 값 ---------- */
+:root {
+  /* 글꼴: 견본 페이지는 자기 서체로 조판한다 */
+  --mj-f-sans: "Moonjar Sans", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --mj-f-display: "Moonjar Display", "Moonjar Sans", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --mj-f-round: "Moonjar Round", "Moonjar Sans", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --mj-f-mono: "Moonjar Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --mj-f-curve-sans: "Curve Sans", "Adobe Blank"; --mj-f-curve-display: "Curve Display", "Adobe Blank"; --mj-f-curve-mono: "Curve Mono", "Adobe Blank";   /* 휘는 획 보기 겹침 글꼴 */
+  --mj-f-compare: "Pretendard Variable", Pretendard, sans-serif;
+  --mj-p-sans: "Page Sans", var(--mj-f-sans); --mj-p-display: "Page Display", var(--mj-f-display);       /* 본문: 나오는 글자만 담은 작은 글꼴 먼저 */
+  --mj-p-round: "Page Round", var(--mj-f-round); --mj-p-mono: "Page Mono", var(--mj-f-mono);
+  /* 크기 */
+  --mj-stage: clamp(15rem, 41svh, 30rem);                      /* 첫 화면 글자 칸 높이 */
+  --mj-hero: clamp(3.75rem, min(19.6vw, 27svh), 15rem);        /* 스크립트가 맞추기 전 크기 */
+  --mj-moon: clamp(3.25rem, 10.4vw, 8.5rem);                   /* 굵기 띠의 ㅇ */
+  --mj-glyph: clamp(15rem, 34vw, 26rem);                       /* 조립기의 큰 글자 */
+  --mj-feature: clamp(2.5rem, 1.9rem + 2vw, 3.75rem);          /* 숫자·기호 칸 */
+  --mj-key: 44px;                                              /* 조립기 글쇠 */
+  /* 남색 면 위의 색 */
+  --mj-on-depth: #ffffff;
+  --mj-on-depth-2: color-mix(in srgb, #ffffff 74%, var(--c-depth));
+  --mj-code-key: #8ea7ff; --mj-code-str: #9fd8c8;              /* 코드 견본: 예약어 · 문자열 */
+}
+@media (min-width: 768px) { :root { --mj-stage: clamp(18rem, 61svh, 35rem); } }
+
 /* ---------- 5. v1.0 이름 호환 (기존 화면이 깨지지 않게) ---------- */
 :root {
   --t-p-hero: var(--t-hero-num); --t-p-kpi: var(--t-kpi); --t-p-title: var(--t-h1);
